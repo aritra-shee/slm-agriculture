@@ -1,0 +1,22 @@
+{"query": "કપાસનો ભાવ શું છે?", "script": "native", "crop": "cotton", "query_category": "market_price", "prediction": {"crop": "cotton", "query_category": "market_price", "specific_entity": "cotton"}}
+{"query": "kapas no bhav shu chhe today", "script": "roman", "crop": "cotton", "query_category": "market_price", "prediction": {"crop": null, "query_category": "general", "specific_entity": null}}
+{"query": "kapas bhav gujarat mandi ma", "script": "roman", "crop": "cotton", "query_category": "market_price", "prediction": {"crop": null, "query_category": "market_price", "specific_entity": null}}
+{"query": "धान की फसल में सिंचाई कब करें", "script": "native", "crop": "rice", "query_category": "irrigation", "prediction": {"crop": "rice", "query_category": "irrigation", "specific_entity": "rice"}}
+{"query": "dhan ki fasal me sichai kab kare", "script": "roman", "crop": "rice", "query_category": "irrigation", "prediction": {"crop": null, "query_category": "general", "specific_entity": null}}
+{"query": "dhan me sichai ka time kya hai", "script": "roman", "crop": "rice", "query_category": "irrigation", "prediction": {"crop": null, "query_category": "general", "specific_entity": null}}
+{"query": "गेहूं के लिए कौन सी किस्म सही है", "script": "native", "crop": "wheat", "query_category": "seed", "prediction": {"crop": "wheat", "query_category": "general", "specific_entity": "wheat"}}
+{"query": "gehu ke liye seed variety batao", "script": "roman", "crop": "wheat", "query_category": "seed", "prediction": {"crop": null, "query_category": "seed", "specific_entity": null}}
+{"query": "सोयाबीन वर कोणता रोग आला आहे", "script": "native", "crop": "soybean", "query_category": "pest_disease", "prediction": {"crop": "soybean", "query_category": "pest_disease", "specific_entity": "soybean"}}
+{"query": "soybean var konta rog aala ahe", "script": "roman", "crop": "soybean", "query_category": "pest_disease", "prediction": {"crop": "soybean", "query_category": "general", "specific_entity": "soybean"}}
+{"query": "મકાઈ માટે સરકારી યોજના કઈ છે", "script": "native", "crop": "maize", "query_category": "scheme", "prediction": {"crop": "maize", "query_category": "scheme", "specific_entity": "maize"}}
+{"query": "makai mate sarkari yojana kai chhe", "script": "roman", "crop": "maize", "query_category": "scheme", "prediction": {"crop": null, "query_category": "scheme", "specific_entity": null}}
+{"query": "ऊस का मौसम कैसा रहेगा आज", "script": "native", "crop": "sugarcane", "query_category": "weather", "prediction": {"crop": "sugarcane", "query_category": "weather", "specific_entity": "sugarcane"}}
+{"query": "us ka mausam kaisa rahega aly", "script": "roman", "crop": "sugarcane", "query_category": "weather", "prediction": {"crop": null, "query_category": "general", "specific_entity": null}}
+{"query": "चना में खाद कब डालना चाहिए", "script": "native", "crop": "chickpea", "query_category": "fertilizer", "prediction": {"crop": "chickpea", "query_category": "fertilizer", "specific_entity": "chickpea"}}
+{"query": "chana me khad kab dalna chahiye", "script": "roman", "crop": "chickpea", "query_category": "fertilizer", "prediction": {"crop": "chickpea", "query_category": "general", "specific_entity": "chickpea"}}
+{"query": "ટામેટાનો બજાર ભાવ કેટલો છે", "script": "native", "crop": "tomato", "query_category": "market_price", "prediction": {"crop": "tomato", "query_category": "market_price", "specific_entity": "tomato"}}
+{"query": "tameta no bazar bhav ketlo chhe", "script": "roman", "crop": "tomato", "query_category": "market_price", "prediction": {"crop": null, "query_category": "general", "specific_entity": null}}
+{"query": "कांदा साठवणूक आणि पाऊस माहिती", "script": "native", "crop": "onion", "query_category": "weather", "prediction": {"crop": "sugarcane", "query_category": "weather", "specific_entity": "sugarcane"}}
+{"query": "kanda sathavnuk ani paus mahiti", "script": "roman", "crop": "onion", "query_category": "weather", "prediction": {"crop": null, "query_category": "general", "specific_entity": null}}
+{"query": "મગફળી વાવણી માટે સારો સમય", "script": "native", "crop": "groundnut", "query_category": "seed", "prediction": {"crop": "groundnut", "query_category": "seed", "specific_entity": "groundnut"}}
+{"query": "mungfali vavani mate time batao", "script": "roman", "crop": "groundnut", "query_category": "seed", "prediction": {"crop": null, "query_category": "general", "specific_entity": null}}
